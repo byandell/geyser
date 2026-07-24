@@ -11,6 +11,7 @@ listing:
     - quarto.qmd
     - posit_gallery.qmd
   type: grid
+  image-height: 180px
   categories: false
 ---
 

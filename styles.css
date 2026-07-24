@@ -1,0 +1,10 @@
+/* Custom CSS for Geyser documentation site */
+
+/* Ensure listing card images in gallery/demos are fully visible regardless of shape or size */
+.quarto-grid-item .card-img-top img,
+.quarto-grid-item .card-img-top,
+.quarto-grid-item .card-img,
+.quarto-grid-item .thumbnail-image {
+  object-fit: contain !important;
+  background-color: #f8f9fa;
+}
