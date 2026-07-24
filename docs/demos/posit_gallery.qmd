@@ -4,6 +4,7 @@ description: "The classic Old Faithful Shiny app as hosted on the official Posit
 author: "Brian S. Yandell"
 image: "../images/faithful.png"
 toc: false
+page-layout: full
 ---
 
 [← Back to Demos Gallery](index.qmd)

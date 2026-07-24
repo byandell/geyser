@@ -4,6 +4,7 @@ description: "A native Quarto Dashboard layout showing Shiny module connections.
 author: "Brian S. Yandell"
 image: "../images/pagesQmd.png"
 toc: false
+page-layout: full
 ---
 
 [← Back to Demos Gallery](index.qmd)

@@ -2,6 +2,7 @@
 title: "Geyser Demos Gallery"
 subtitle: "Explore interactive R Shiny modules powered by WebAssembly (Shinylive)"
 toc: false
+page-layout: full
 listing:
   contents:
     - build_module.qmd
