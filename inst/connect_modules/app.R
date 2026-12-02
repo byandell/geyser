@@ -1,7 +1,7 @@
 # context: setup
 # challenge is that there is now a bioconductor package called "geyser"
-# pak::pak("geyser")
-# library(geyser)
+pak::pak("byandell/geyser")
+library(geyser)
 
 # context: ui
 ui <- bslib::page_navbar(
