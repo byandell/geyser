@@ -31,7 +31,7 @@ Earlier versions of these slide decks are available from [Posit Connect](https:/
 
 Live demos rendered with GitHub Pages:
 
-- [`geyser` demos](demos/) ([source](https://github.com/byandell/geyser/blob/main/docs/demos/index.qmd)) ([prompt](https://byandell.github.io/Documentation/prompts/gallery.html))
+- [`geyser` demos](demos/) ([source](https://github.com/byandell/geyser/blob/main/docs/demos/index.qmd)) ([prompt](https://byandell.github.io/DocumentTools/prompts/gallery.html))
   - [Build Module](demos/build_module.html) ([source](https://github.com/byandell/geyser/blob/main/docs/demos/build_module.qmd)) ([code](https://github.com/byandell/geyser/blob/main/inst/build_module/4_moduleServer/app.R))
   - [Connect Modules](demos/connect_modules.html) ([source](https://github.com/byandell/geyser/blob/main/docs/demos/connect_modules.qmd)) ([code](https://github.com/byandell/geyser/blob/main/inst/connect_modules/app.R))
   - [Python Module](demos/python_module.html) ([source](https://github.com/byandell/geyser/blob/main/docs/demos/python_module.qmd)) ([code](https://github.com/byandell/geyser/blob/main/inst/build_module/5_python/app_hist.py))
@@ -57,9 +57,9 @@ slide deck.
 I built demos on GitHub Pages using
 [shinylive](https://shiny.posit.co/py/get-started/shinylive.html).
 See
-[Showcase Shiny Apps and Code](https://byandell.github.io/Documentation/prompts/gallery.html)
+[Document Tools: Create Shiny App Gallery](https://byandell.github.io/DocumentTools/prompts/gallery.html)
 and
-[Deploy GitHub Pages via GitHub Actions](https://byandell.github.io/Documentation/github/actions.html)
+[Document Tools: Deploy with GitHub Actions](https://byandell.github.io/DocumentTools/github/actions.html)
 for more information.
 
 ## R and Python Package Layouts
